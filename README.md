@@ -18,7 +18,7 @@ An attacker can capture a password reset request in BurpSuite, send it to `Intru
 
 This repository has a Python3 script named [hunter.py](./hunter.py) that will brute-force the usernames and attempt to determine the real username based on average request duration.
 
-To help mitigate false positives, the program takes the average time of each username base on the number of iterations performed. The user can specify the number of iterations via the `--iterations` argument.
+To help mitigate false positives, the program takes the average time of each username based on the number of iterations performed. The user can specify the number of iterations via the `--iterations` argument.
 
 ```bash
 # display the arguments and help info for the program
