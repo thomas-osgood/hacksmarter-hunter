@@ -12,7 +12,7 @@ The `Forgot Password?` page states `Enter your username. We will send a reset li
 
 ### "Traditional" Method
 
-An attacker can capture a password reset request in BurpSuite, send it to `Intruder` and have BurpSuite brute force the usernames list. The attacker can then sort the results by time (from longest to shortest) and see take the longest round-trip username as the answer.
+An attacker can capture a password reset request in BurpSuite, send it to `Intruder` and have BurpSuite brute force the usernames list. The attacker can then sort the results by time (from longest to shortest) and take the longest round-trip username as the answer.
 
 ### Custom Method
 
