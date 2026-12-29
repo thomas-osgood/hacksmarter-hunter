@@ -8,7 +8,11 @@ The user is presented with a website login form that also has a `Forgot Password
 
 When the user fills in credentials and submits them, the site does not give any kind of feedback that will help determine if the user exists or if the credentials are correct. There is nothing that can be used on the `Login` page.
 
+![login page](./media/login_page.png)
+
 The `Forgot Password?` page states `Enter your username. We will send a reset link to the associated email.`. This small bit of information can be used to help determine the username. If the username is valid, the backend will have to generate a random password and send an email, meaning a valid username will have a larger round-trip time than invalid usernames.
+
+![reset password page](./media/reset_page.png)
 
 ### "Traditional" Method
 
